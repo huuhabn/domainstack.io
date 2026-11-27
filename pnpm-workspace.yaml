@@ -42,3 +42,16 @@ allowBuilds:
   '@nestjs/core': false
 minimumReleaseAgeExclude:
   - rdapper
+permissions:
+  '@tanstack/react-hotkeys':
+    skills: true
+  '@tanstack/react-table':
+    skills: true
+  '@trpc/client':
+    skills: true
+  '@trpc/server':
+    skills: true
+  '@trpc/tanstack-react-query':
+    skills: true
+  ai:
+    skills: true
